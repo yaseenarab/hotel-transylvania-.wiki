@@ -1,9 +1,10 @@
 # [Hotel Transylvania](<https://github.com/yaseenarab/hotel-transylvania->)
 
-Welcome to the Hotel Transylvania stay-and-shop reservation system!
+Welcome to the Hotel Transylvania stay-and-shop reservation system! We are currently developing a monolithic application designed to offer a shopping experience and managing reservations for guests. Additionally, the system allows for hotel-wide reservation and room management for clerks, as well as additional functionalities for administrators.
 
 ## Members:
 
+Our group is composed of six people:
 * **Yaseen Arab**: Project Manager
     * Use Cases:
         * Guest login
