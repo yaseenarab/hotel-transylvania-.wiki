@@ -60,10 +60,10 @@ This section contains documents and information relevant to our second iteration
 
 The link above leads to an `.mp4` file showing a small demonstration of what we have created so far!
 
-### Summary Document
+### [Summary Document](https://github.com/yaseenarab/hotel-transylvania-/files/14879562/HotelTransylvania-Iteration2.pdf)
 
 This `.pdf` file contains a summary of our progress and analysis / design documents during this iteration.
 
-### Source Code
+### [Source Code](https://github.com/yaseenarab/hotel-transylvania-/files/14879567/src.zip)
 
 A `.zip` file containing the iteration's files needed to compile and run the program
