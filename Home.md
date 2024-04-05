@@ -51,3 +51,19 @@ Our group is composed of six people:
 ## [Trello Board](<https://trello.com/b/DGRngcqq/software-1-project>)
 
 Our group's current and completed tasks can be found in the link above.
+
+## Iteration 2
+
+This section contains documents and information relevant to our second iteration of the project:
+
+### [Prototype Demo](<https://www.mediafire.com/file/slf3rdvb5b4dh63/Iteration2Demo.MP4/file>)
+
+The link above leads to an `.mp4` file showing a small demonstration of what we have created so far!
+
+### Summary Document
+
+This `.pdf` file contains a summary of our progress and analysis / design documents during this iteration.
+
+### Source Code
+
+A `.zip` file containing the iteration's files needed to compile and run the program
