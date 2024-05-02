@@ -70,4 +70,10 @@ A `.zip` file containing the iteration's files needed to compile and run the pro
 
 ## Iteration 3
 
-### [use case videos] 
+### [use case videos]  
+Yaseen Arab
+Mitchell Thompson
+Daniel Michael
+Jacob Sponsel
+Chris Thompson
+Rafe Loya
