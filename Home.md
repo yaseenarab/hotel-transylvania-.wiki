@@ -72,7 +72,7 @@ A `.zip` file containing the iteration's files needed to compile and run the pro
 
 ### [use case videos] 
 *** add the link after your name ***
-### [Yaseen Arab](https://baylor0-my.sharepoint.com/:v:/r/personal/yaseen_arab1_baylor_edu/Documents/[Recording-20240502_170834.webm](https://baylor0-my.sharepoint.com/:v:/r/personal/yaseen_arab1_baylor_edu/Documents/Recording-20240502_170834.webm?csf=1&web=1&e=cUNgsI&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)?csf=1&web=1&e=cUNgsI&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+### [Yaseen Arab](https://baylor0-my.sharepoint.com/:v:/g/personal/yaseen_arab1_baylor_edu/EbjfwyBPXvJAhScqo7fMX0UBUsn_uu-rMW6GhdOsBYe37A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=mj4zIR)
 
 * Mitchell Thompson :
 * Daniel Michael :
