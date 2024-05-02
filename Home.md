@@ -68,6 +68,6 @@ This `.pdf` file contains a summary of our progress and analysis / design docume
 
 A `.zip` file containing the iteration's files needed to compile and run the program
 
-## Iteration 2
+## Iteration 3
 
 ### [use case videos] 
