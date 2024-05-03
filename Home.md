@@ -44,10 +44,8 @@ Our group is composed of six people:
 * **Jacob Sponsel**: Project Librarian
     * Use Cases:
         * Guest reservation
-        * Editing preexisting guest reservation
         * Update room prices for suites
         * Late check-in
-        * Update guest profile information
 
 ## [Trello Board](<https://trello.com/b/DGRngcqq/software-1-project>)
 
