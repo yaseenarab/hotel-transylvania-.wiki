@@ -36,10 +36,11 @@ Our group is composed of six people:
 * **Chris Thompson**: Quality Manager
     * Use Cases:
         * Add rooms
-        * Check availability of a room
-        * Changing the date of a reservation
-        * Corporate reservation
-        * Store purchase
+        * Edit rooms
+        * Clerk view reservations
+        * Clerk edit reservations
+        * Reset user password
+        * Create clerk account
 * **Jacob Sponsel**: Project Librarian
     * Use Cases:
         * Guest reservation
