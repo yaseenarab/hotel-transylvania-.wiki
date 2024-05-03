@@ -12,6 +12,8 @@ Our group is composed of six people:
         * Editing preexisting guest reservation
         * Reservation change
         * Changing room mid-stay
+        * canceling Reservation
+        * add a new reservation from the edit page
         * Late check-out
 * **Mitchell Thompson**: Quality Assurance Engineer
     * Use Cases:
