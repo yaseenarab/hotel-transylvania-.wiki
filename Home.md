@@ -22,7 +22,6 @@ Our group is composed of six people:
         * Early check-in
 * **Daniel Michael**: Requirements Manager
     * Use Cases:
-        * Guest login
         * Editing preexisting guest reservation
         * Unsatisfied customer wants a better room
         * One-night stay
