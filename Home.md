@@ -77,4 +77,4 @@ A `.zip` file containing the iteration's files needed to compile and run the pro
 ### [Daniel Michael](https://baylor0-my.sharepoint.com/:v:/r/personal/daniel_michael1_baylor_edu/Documents/Screen%20recorder_05-02-2024_20-51-50-437.mp4?csf=1&web=1&e=5fGY8v&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 * Jacob Sponsel :
 * Chris Thompson :
-* Rafe Loya : 
+### [Rafe Loya](https://youtu.be/pmp5h-txzvw) : 
