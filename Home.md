@@ -29,9 +29,8 @@ Our group is composed of six people:
 * **Rafe Loya**: Design Engineer
     * Use Cases:
         * Guest home page
-        * Room unavailable for indefinite period
-        * Hotel clerk account creation
-        * Adding individual to "Do Not Rent" list
+        * Shopping at the hotel
+        * Store purchase
 * **Chris Thompson**: Quality Manager
     * Use Cases:
         * Add rooms
