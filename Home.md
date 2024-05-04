@@ -69,12 +69,20 @@ A `.zip` file containing the iteration's files needed to compile and run the pro
 
 ## Iteration 3
 
-### [use case videos] 
-*** add the link after your name ***
-### [Yaseen Arab](https://baylor0-my.sharepoint.com/:v:/g/personal/yaseen_arab1_baylor_edu/EbjfwyBPXvJAhScqo7fMX0UBUsn_uu-rMW6GhdOsBYe37A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=mj4zIR)
+### Use Case Videos
 
-* Mitchell Thompson :
-### [Daniel Michael](https://baylor0-my.sharepoint.com/:v:/r/personal/daniel_michael1_baylor_edu/Documents/Screen%20recorder_05-02-2024_20-51-50-437.mp4?csf=1&web=1&e=5fGY8v&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
-* Jacob Sponsel :
-* Chris Thompson :
-### [Rafe Loya](https://youtu.be/pmp5h-txzvw) : 
+#### [Yaseen Arab](https://baylor0-my.sharepoint.com/:v:/g/personal/yaseen_arab1_baylor_edu/EbjfwyBPXvJAhScqo7fMX0UBUsn_uu-rMW6GhdOsBYe37A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=mj4zIR)
+
+#### [Daniel Michael](https://baylor0-my.sharepoint.com/:v:/r/personal/daniel_michael1_baylor_edu/Documents/Screen%20recorder_05-02-2024_20-51-50-437.mp4?csf=1&web=1&e=5fGY8v&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+
+#### [Rafe Loya](https://youtu.be/pmp5h-txzvw)
+
+#### Mitchell Thompson
+
+#### Jacob Sponsel
+
+#### Chris Thompson
+
+### Final Deliverable
+
+### Implementation Package
