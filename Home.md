@@ -85,6 +85,6 @@ A `.zip` file containing the iteration's files needed to compile and run the pro
 
 ### Final Deliverable
 
-### [Implementation Package (FOR TESTING / GRADING)](https://github.com/yaseenarab/hotel-transylvania-/files/15211788/ExecutablePackage.zip)
+### [Implementation Package (FOR TESTING / GRADING)]
 
-### Executable Package
+### [Executable Package](https://github.com/yaseenarab/hotel-transylvania-/files/15211788/ExecutablePackage.zip)
