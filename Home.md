@@ -81,7 +81,7 @@ A `.zip` file containing the iteration's files needed to compile and run the pro
 
 #### Jacob Sponsel
 
-#### Chris Thompson
+#### [Chris Thompson] (https://youtu.be/ztH7XjcO3gc)
 
 ### Final Deliverable
 
