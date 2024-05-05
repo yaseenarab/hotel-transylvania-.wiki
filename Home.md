@@ -71,20 +71,38 @@ A `.zip` file containing the iteration's files needed to compile and run the pro
 
 ### Use Case Videos
 
-#### [Yaseen Arab](https://baylor0-my.sharepoint.com/:v:/g/personal/yaseen_arab1_baylor_edu/EbjfwyBPXvJAhScqo7fMX0UBUsn_uu-rMW6GhdOsBYe37A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=mj4zIR)
+Videos explaining our contributions to the project.
 
-#### [Daniel Michael](https://baylor0-my.sharepoint.com/:v:/r/personal/daniel_michael1_baylor_edu/Documents/Screen%20recorder_05-02-2024_20-51-50-437.mp4?csf=1&web=1&e=5fGY8v&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
+* [Yaseen Arab](https://baylor0-my.sharepoint.com/:v:/g/personal/yaseen_arab1_baylor_edu/EbjfwyBPXvJAhScqo7fMX0UBUsn_uu-rMW6GhdOsBYe37A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D&e=mj4zIR)
 
-#### [Rafe Loya](https://youtu.be/pmp5h-txzvw)
+* [Daniel Michael](https://baylor0-my.sharepoint.com/:v:/r/personal/daniel_michael1_baylor_edu/Documents/Screen%20recorder_05-02-2024_20-51-50-437.mp4?csf=1&web=1&e=5fGY8v&nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJTdHJlYW1XZWJBcHAiLCJyZWZlcnJhbFZpZXciOiJTaGFyZURpYWxvZy1MaW5rIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXcifX0%3D)
 
-#### Mitchell Thompson
+* [Rafe Loya](https://youtu.be/pmp5h-txzvw)
 
-#### Jacob Sponsel
+* Mitchell Thompson
 
-#### [Chris Thompson](https://youtu.be/ztH7XjcO3gc)
+* Jacob Sponsel
+
+* [Chris Thompson](https://youtu.be/ztH7XjcO3gc)
 
 ### [Final Deliverable](https://github.com/yaseenarab/hotel-transylvania-/files/15211829/HotelTransylvania-FinalDeliverable-1.pdf)
 
+Document containing the artifacts and most (if not all) of the contents we have developed for the project.
+
 ### [Implementation Package (FOR TESTING / GRADING)](https://www.mediafire.com/file/8i37hoy90q2tnj0/hotel-transylvania-.zip/file)
+
+***THIS IS THE FILE TO USE FOR TESTING / GRADING!*** To get our project running in IntelliJ, navigate to the `Run/Debug Configurations` in the top right of the application and click `Edit Configurations...`:
+
+![Screenshot 2024-05-05 001157](https://github.com/yaseenarab/hotel-transylvania-/assets/156972982/abbf0a37-7319-4e03-837f-ee79b1468272)
+
+Click the `+` symbol in the top left of the new `Run/Debug Configurations` window and click `Application`:
+
+![image](https://github.com/yaseenarab/hotel-transylvania-/assets/156972982/4ab1a062-1d0a-4582-ad2a-b6434d605d37)
+
+On the right pane of the window, enter `Hotel.Main` into the `Main class` text field, and for the working directory, navigate to the `Databases` folder and choose it:
+
+![Screenshot 2024-05-05 002454](https://github.com/yaseenarab/hotel-transylvania-/assets/156972982/f49a33fd-cff1-4053-9c71-d3a1bdfe4b01)
+
+Click `Apply` and `OK`, now when running / debugging, the application will load correctly
 
 ### [Executable Package](https://github.com/yaseenarab/hotel-transylvania-/files/15211788/ExecutablePackage.zip)
