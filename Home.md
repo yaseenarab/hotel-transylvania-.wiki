@@ -83,7 +83,7 @@ A `.zip` file containing the iteration's files needed to compile and run the pro
 
 #### [Chris Thompson](https://youtu.be/ztH7XjcO3gc)
 
-### Final Deliverable
+### [Final Deliverable](https://github.com/yaseenarab/hotel-transylvania-/files/15211829/HotelTransylvania-FinalDeliverable-1.pdf)
 
 ### [Implementation Package (FOR TESTING / GRADING)](https://www.mediafire.com/file/8i37hoy90q2tnj0/hotel-transylvania-.zip/file)
 
