@@ -106,3 +106,5 @@ On the right pane of the window, enter `Hotel.Main` into the `Main class` text f
 Click `Apply` and `OK`, now when running / debugging, the application will load correctly
 
 ### [Executable Package](https://github.com/yaseenarab/hotel-transylvania-/files/15211788/ExecutablePackage.zip)
+
+A `.zip` file containing the files necessary to run the project as an executable. *Important note: this version is not capable of loading images*
